@@ -15,6 +15,4 @@ python eyes.py
 ```
 Put your own photo in the same folder and name it `eyes.jpg`.
 
-<p align="center">
-  <img src="eyes.jpg" alt="My photo" width="300">
-</p>
+<img src="eye.py/eyes.jpg" alt="My photo" width="300">
